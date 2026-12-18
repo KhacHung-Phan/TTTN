@@ -1,0 +1,6 @@
+~$*
+*.zip
+*.pt
+*.pth
+*.onnx
+runs_thermal/

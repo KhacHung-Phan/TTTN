@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "parameters": 2590425,
+    "changes": {
+      "uib_layers": [],
+      "scdown_layers": []
+    },
+    "forward_backward": "pass"
+  },
+  "uib": {
+    "parameters": 2534617,
+    "changes": {
+      "uib_layers": [
+        13,
+        19
+      ],
+      "scdown_layers": []
+    },
+    "forward_backward": "pass"
+  },
+  "scdown": {
+    "parameters": 2201433,
+    "changes": {
+      "uib_layers": [],
+      "scdown_layers": [
+        5,
+        7
+      ]
+    },
+    "forward_backward": "pass"
+  },
+  "nano": {
+    "parameters": 2145625,
+    "changes": {
+      "uib_layers": [
+        13,
+        19
+      ],
+      "scdown_layers": [
+        5,
+        7
+      ]
+    },
+    "forward_backward": "pass"
+  },
+  "integration": {
+    "synthetic_train_epochs": 1,
+    "checkpoint_reload": "pass",
+    "rebuild_from_checkpoint_yaml": "pass",
+    "validation_cli": "pass",
+    "onnx_checker": "pass",
+    "onnxruntime_parity": "pass",
+    "onnx_max_abs_error": 6.103515625e-05,
+    "result_bundle": "pass",
+    "jetson_tensorrt": "not tested: hardware not available",
+    "real_dataset_accuracy": "not tested: synthetic data only"
+  }
+}

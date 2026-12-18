@@ -1,0 +1,11 @@
+# Replace this with your existing YOLO detection data.yaml when available.
+# The names and their order MUST match the numeric class IDs in label .txt files.
+# These three names are examples for the discussed drone task, not inferred labels.
+path: 'D:/datasets/drone'
+train: images/train
+val: images/val
+# test: images/test  # chỉ thêm nếu thực sự có tập test riêng
+names:
+  0: fire
+  1: human
+  2: smoke

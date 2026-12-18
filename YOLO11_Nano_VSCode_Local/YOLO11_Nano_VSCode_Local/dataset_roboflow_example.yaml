@@ -1,0 +1,12 @@
+# Ví dụ nếu data.yaml nằm ngay trong D:/datasets/drone/ và có train/valid.
+# Có thể dùng trực tiếp file data.yaml đi kèm dataset thay vì mẫu này.
+path: 'D:/datasets/drone'
+train: train/images
+val: valid/images
+# test: test/images   # chỉ thêm nếu thực sự có tập test riêng
+
+# Đây chỉ là tên minh họa. GIỮ ĐÚNG tên và thứ tự ID trong dataset của bạn.
+names:
+  0: fire
+  1: human
+  2: smoke

@@ -1,0 +1,7 @@
+{
+  "tests": 8,
+  "result": "pass",
+  "platform": "Linux Python 3.12",
+  "windows_gpu_executed": false,
+  "architecture_changed": false
+}

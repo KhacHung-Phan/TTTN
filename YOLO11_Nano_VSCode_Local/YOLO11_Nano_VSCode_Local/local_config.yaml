@@ -1,0 +1,22 @@
+# SỬA DÒNG NÀY: trỏ tới file data.yaml của dataset trên máy bạn.
+# Dùng dấu / trong đường dẫn Windows để dễ đọc và tránh lỗi escape.
+#data_yaml: 'D:/datasets/drone/data.yaml'
+data_yaml: 'E:/UTE HK6/DA1/Drone/Dataset/RGBT-3M/RGBT_Thermal_YOLO/thermal.yaml'
+
+# Bản kết hợp UIBLite + SCDown. Các bản đối chứng: baseline, uib, scdown.
+variant: nano
+epochs: 100
+imgsz: 640
+batch: 8
+
+# auto: dùng GPU NVIDIA nếu PyTorch thấy CUDA, ngược lại dùng CPU.
+# Có thể đặt '0' để yêu cầu GPU, hoặc 'cpu' để chạy CPU.
+device: auto
+workers: 0
+seed: 42
+amp: false
+
+# Đường dẫn tương đối tính từ nơi đặt local_config.yaml.
+project: 'runs/train'
+run_name: null
+pretrained: 'yolo11n.pt'

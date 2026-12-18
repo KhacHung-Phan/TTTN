@@ -1,0 +1,7 @@
+# Install torch/torchvision CPU or CUDA separately using README_VI.md first.
+ultralytics==8.3.221
+numpy==1.26.4
+opencv-python==4.10.0.84
+onnx==1.17.0
+onnxruntime==1.20.1
+PyYAML>=6.0,<7

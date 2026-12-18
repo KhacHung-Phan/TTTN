@@ -1,0 +1,109 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+    "torch": "2.5.1+cpu",
+    "ultralytics": "8.3.221",
+    "cuda_available": false,
+    "cuda_runtime": null,
+    "gpu": null
+  },
+  "models": [
+    {
+      "variant": "baseline",
+      "classes": 3,
+      "imgsz": 640,
+      "parameters": 2590425,
+      "gflops_estimate": 6.440448,
+      "strides": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "prediction_shape": [
+        1,
+        7,
+        8400
+      ],
+      "changes": {
+        "uib_layers": [],
+        "scdown_layers": []
+      }
+    },
+    {
+      "variant": "uib",
+      "classes": 3,
+      "imgsz": 640,
+      "parameters": 2534617,
+      "gflops_estimate": 6.2630912,
+      "strides": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "prediction_shape": [
+        1,
+        7,
+        8400
+      ],
+      "changes": {
+        "uib_layers": [
+          13,
+          19
+        ],
+        "scdown_layers": []
+      }
+    },
+    {
+      "variant": "scdown",
+      "classes": 3,
+      "imgsz": 640,
+      "parameters": 2201433,
+      "gflops_estimate": 6.062592,
+      "strides": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "prediction_shape": [
+        1,
+        7,
+        8400
+      ],
+      "changes": {
+        "uib_layers": [],
+        "scdown_layers": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "variant": "nano",
+      "classes": 3,
+      "imgsz": 640,
+      "parameters": 2145625,
+      "gflops_estimate": 5.8852351999999994,
+      "strides": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "prediction_shape": [
+        1,
+        7,
+        8400
+      ],
+      "changes": {
+        "uib_layers": [
+          13,
+          19
+        ],
+        "scdown_layers": [
+          5,
+          7
+        ]
+      }
+    }
+  ]
+}

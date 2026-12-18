@@ -1,0 +1,6 @@
+{
+  "donor_classes": 80,
+  "target_classes": 3,
+  "shared_first_layer_exact_match": true,
+  "donor_is_random_not_pretrained": true
+}
