@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="thermal-detection" name="So do">
+    <mxGraphModel dx="940" dy="669" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="924" pageHeight="371" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="input" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Tệp H.264&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;640 × 640&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="14.5" y="12.5" as="geometry" />
+        </mxCell>
+        <mxCell id="decode" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Giải mã&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Khung hình&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="246.5" y="12.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mux" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;nvstreammux&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Ghép lô&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="478.5" y="12.5" as="geometry" />
+        </mxCell>
+        <mxCell id="infer" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;nvinfer&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;TensorRT&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="710.5" y="12.5" as="geometry" />
+        </mxCell>
+        <mxCell id="metadata" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Siêu dữ liệu đối tượng&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72.5" width="382" x="128" y="153.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nms" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Giải mã đầu ra và NMS&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72.5" width="342" x="565.5" y="153.5" as="geometry" />
+        </mxCell>
+        <mxCell id="throughput" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Đo thông lượng&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Tắt vẽ hộp và đồng bộ phát&lt;/div&gt;" vertex="1">
+          <mxGeometry height="77" width="424.5" x="14.5" y="279.5" as="geometry" />
+        </mxCell>
+        <mxCell id="accuracy" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Đánh giá độ chính xác&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Ghép tệp KITTI với mã khung&lt;/div&gt;" vertex="1">
+          <mxGeometry height="77" width="435.5" x="472" y="279.5" as="geometry" />
+        </mxCell>
+        <mxCell id="input-decode" edge="1" parent="1" source="input" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="decode">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="decode-mux" edge="1" parent="1" source="decode" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="mux">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mux-infer" edge="1" parent="1" source="mux" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="infer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="infer-nms" edge="1" parent="1" source="infer" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.2;exitX=0.5100502512562815;exitY=1;exitPerimeter=0;entryX=0.7207602339181286;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="nms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nms-metadata" edge="1" parent="1" source="nms" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="metadata">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="metadata-throughput" edge="1" parent="1" source="metadata" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.2;exitX=0.4725130890052356;exitY=1;exitPerimeter=0;entryX=0.6925795053003534;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="throughput">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="metadata-accuracy" edge="1" parent="1" source="metadata" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.2;exitX=0.4725130890052356;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;fontFamily=Times New Roman;fontColor=#000000;" target="accuracy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="308.5" y="253" />
+              <mxPoint x="689.75" y="253" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

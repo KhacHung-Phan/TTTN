@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="thermal-detection" name="So do">
+    <mxGraphModel dx="1307" dy="930" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="924" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading-a" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;" value="&lt;div style=&quot;font-size:21px;font-weight:bold&quot;&gt;A. Nền tảng bay đã thử nghiệm&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="893" x="14.5" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="remote" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Tay điều khiển&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Bộ thu tín hiệu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87.5" width="276.5" x="14.5" y="49.5" as="geometry" />
+        </mxCell>
+        <mxCell id="flight" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Bộ điều khiển bay&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;INAV, GPS và la bàn&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87.5" width="276.5" x="324" y="49.5" as="geometry" />
+        </mxCell>
+        <mxCell id="motors" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Cụm động lực&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Bốn động cơ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87.5" width="276.5" x="633" y="49.5" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-b" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;" value="&lt;div style=&quot;font-size:21px;font-weight:bold&quot;&gt;B. Thử nghiệm nhận dạng độc lập&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="893" x="14.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="thermal" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Ảnh nhiệt&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Video H.264&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="14.5" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="preprocess" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Xử lý đầu vào&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Đệm biên&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="246.5" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yolo" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;YOLO11&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Suy luận&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="478.5" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="result" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;strokeWidth=1.6;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Kết quả&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;Hộp và lớp&lt;/div&gt;" vertex="1">
+          <mxGeometry height="87" width="199" x="710.5" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="remote-flight" edge="1" parent="1" source="remote" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#000000;" target="flight">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flight-motors" edge="1" parent="1" source="flight" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#000000;" target="motors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="thermal-preprocess" edge="1" parent="1" source="thermal" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#000000;" target="preprocess">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="preprocess-yolo" edge="1" parent="1" source="preprocess" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#000000;" target="yolo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yolo-result" edge="1" parent="1" source="yolo" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#000000;" target="result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="divider" parent="1" style="shape=line;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="2" width="891" x="16.5" y="320.5" as="geometry" />
+        </mxCell>
+        <mxCell id="integration" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" value="&lt;div style=&quot;font-size:21px;font-weight:bold&quot;&gt;Bước tích hợp dự kiến   •   camera trên drone truyền ảnh cho bộ xử lý biên&lt;/div&gt;" vertex="1">
+          <mxGeometry height="38" width="895" x="14.5" y="338" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
