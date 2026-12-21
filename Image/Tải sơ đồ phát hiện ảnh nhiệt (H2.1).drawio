@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="thermal-detection" name="So do">
-    <mxGraphModel dx="1555" dy="1107" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="924" pageHeight="431" math="0" shadow="0">
+    <mxGraphModel dx="1481" dy="817" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="924" pageHeight="431" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -13,7 +13,7 @@
         <mxCell id="context" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Ngữ cảnh&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;SPPF, C2PSA&lt;/div&gt;" vertex="1">
           <mxGeometry height="87" width="276.5" x="633" y="12.5" as="geometry" />
         </mxCell>
-        <mxCell id="fusion" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Hợp nhất hai chiều   •   tăng mẫu, ghép kênh và giảm mẫu&lt;/div&gt;" vertex="1">
+        <mxCell id="fusion" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Hợp nhất hai chiều - tăng mẫu, ghép kênh và giảm mẫu&lt;/div&gt;" vertex="1">
           <mxGeometry height="52" width="893" x="14.5" y="124.5" as="geometry" />
         </mxCell>
         <mxCell id="p3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;P3   /   bước 8&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;80 × 80  •  6.400 vị trí&lt;/div&gt;" vertex="1">
@@ -25,7 +25,7 @@
         <mxCell id="p5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;P5   /   bước 32&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;20 × 20  •  400 vị trí&lt;/div&gt;" vertex="1">
           <mxGeometry height="78.5" width="276" x="632" y="209.5" as="geometry" />
         </mxCell>
-        <mxCell id="detect" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Đầu phát hiện   •   8.400 vị trí&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;4 tọa độ hộp và 3 điểm lớp tại mỗi vị trí sau giải mã&lt;/div&gt;" vertex="1">
+        <mxCell id="detect" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Times New Roman;strokeWidth=1.6;fontColor=#33001A;" value="&lt;div style=&quot;font-size: 21px; font-weight: bold; line-height: 1.35;&quot;&gt;Đầu phát hiện - 8.400 vị trí&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.35&quot;&gt;4 tọa độ hộp và 3 điểm lớp tại mỗi vị trí sau giải mã&lt;/div&gt;" vertex="1">
           <mxGeometry height="88.5" width="893" x="14.5" y="323.5" as="geometry" />
         </mxCell>
         <mxCell id="input-features" edge="1" parent="1" source="input" style="edgeStyle=none;endArrow=open;endFill=0;endSize=6;strokeColor=#435D72;strokeWidth=2.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;fontColor=#33001A;fontFamily=Times New Roman;" target="features">

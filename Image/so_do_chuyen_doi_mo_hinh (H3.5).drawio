@@ -1,0 +1,62 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="page1">
+    <mxGraphModel dx="1481" dy="817" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="960" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="Các đường chuyển đổi đã thực nghiệm với mô hình gốc" vertex="1">
+          <mxGeometry height="35" width="900" x="14" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="pt" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="PyTorch&lt;br&gt;&lt;span style=&quot;font-weight:normal&quot;&gt;best.pt&lt;/span&gt;" vertex="1">
+          <mxGeometry height="158" width="185" x="14" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="ONNX FP32" vertex="1">
+          <mxGeometry height="76" width="176" x="263" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="ONNX Runtime  •  FP32 hoặc QDQ INT8" vertex="1">
+          <mxGeometry height="76" width="423" x="487" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="pt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="a1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="195" />
+              <mxPoint x="230" y="93" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="b1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="Xuất NCNN" vertex="1">
+          <mxGeometry height="76" width="176" x="263" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="NCNN  •  tệp tham số và trọng số FP16" vertex="1">
+          <mxGeometry height="76" width="423" x="487" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="pt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="b2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="ONNX FP32" vertex="1">
+          <mxGeometry height="76" width="176" x="263" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=20;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="TensorRT  •  dựng engine trên Jetson" vertex="1">
+          <mxGeometry height="76" width="423" x="487" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="pt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="a3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="195" />
+              <mxPoint x="230" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontColor=#000000;" target="b3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
